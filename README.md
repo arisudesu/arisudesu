@@ -31,11 +31,11 @@ Have a look at [my site](https://arisu.dev), too.
 <!--START_SECTION:waka-->
 
 ```txt
-Go                         7 hrs 36 mins         =========................   36.56 %
-PHP                        2 hrs 55 mins         ===-.....................   14.09 %
-Other                      2 hrs 37 mins         ===......................   12.64 %
-JavaScript                 1 hr 33 mins          ==.......................   07.47 %
-JSON                       1 hr 18 mins          =-.......................   06.26 %
+Go                         7 hrs 36 mins         =========................   35.05 %
+Python                     3 hrs 33 mins         ====.....................   16.41 %
+PHP                        2 hrs 55 mins         ===-.....................   13.51 %
+JavaScript                 1 hr 33 mins          ==.......................   07.16 %
+Vue                        47 mins               =........................   03.61 %
 ```
 
 <!--END_SECTION:waka-->
