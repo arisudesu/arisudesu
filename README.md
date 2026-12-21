@@ -31,11 +31,11 @@ Have a look at [my site](https://arisu.dev), too.
 <!--START_SECTION:waka-->
 
 ```txt
-Go                   11 hrs 51 mins        =============............   52.09 %
-Markdown             2 hrs 28 mins         ==-......................   10.87 %
-Terraform Template   1 hr 22 mins          =-.......................   06.07 %
-Text                 1 hr 22 mins          =-.......................   06.04 %
-Other                58 mins               =........................   04.26 %
+Go                   10 hrs 11 mins        ============.............   48.79 %
+Markdown             2 hrs 26 mins         ===......................   11.67 %
+Terraform Template   1 hr 22 mins          =-.......................   06.62 %
+Text                 1 hr 22 mins          =-.......................   06.58 %
+Other                58 mins               =........................   04.64 %
 ```
 
 <!--END_SECTION:waka-->
