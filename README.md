@@ -31,11 +31,11 @@ Have a look at [my site](https://arisu.dev), too.
 <!--START_SECTION:waka-->
 
 ```txt
-Go                         6 hrs 41 mins         ============-............   49.77 %
-Text                       3 hrs 18 mins         ======...................   24.57 %
-YAML                       1 hr 2 mins           ==.......................   07.70 %
-C#                         50 mins               =-.......................   06.28 %
-Nginx configuration file   38 mins               =........................   04.77 %
+Go                         5 hrs 38 mins         =============-...........   54.12 %
+Text                       2 hrs 47 mins         ======-..................   26.83 %
+YAML                       1 hr 1 min            ==-......................   09.77 %
+Nginx configuration file   38 mins               =-.......................   06.15 %
+JSON                       8 mins                -........................   01.39 %
 ```
 
 <!--END_SECTION:waka-->
